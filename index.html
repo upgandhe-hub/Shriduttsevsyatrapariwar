@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>कुरवपूर यात्रा मार्गदर्शन | श्रीपाद श्रीवल्लभ कुरवपूर दर्शन यात्रा</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Noto Sans Devanagari, Telugu & Kannada -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;600;700;800&family=Noto+Sans+Telugu:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Devanagari"', '"Plus Jakarta Sans"', '"Noto Sans Telugu"', '"Noto Sans Kannada"', 'sans-serif'],
+                    },
+                    colors: {
+                        saffron: {
+                            50: '#fff8f1',
+                            100: '#ffedd5',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                        },
+                        maroon: {
+                            800: '#7c2d12',
+                            900: '#5c1d0c',
+                        },
+                        cream: '#fffbeb',
+                        gold: '#d97706'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fffbeb;
+            color: #292524;
+            font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Kannada', sans-serif;
+        }
+        .spiritual-hero {
+            background-color: #7c2d12;
+            background-image: radial-gradient(#d97706 0.9px, transparent 0.9px), radial-gradient(#d97706 0.9px, #7c2d12 0.9px);
+            background-size: 36px 36px;
+            background-position: 0 0, 18px 18px;
+        }
+        .card-lift {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px -8px rgba(124, 45, 18, 0.16);
+        }
+    </style>
+</head>
+<body class="pb-24 md:pb-0 antialiased selection:bg-orange-200 selection:text-maroon-900">
+
+    <!-- Top Spiritual Invocation Strip -->
+    <div id="topMantra" class="bg-maroon-900 text-amber-200 text-center py-1.5 px-3 text-xs sm:text-sm font-medium tracking-wide border-b border-amber-500/30">
+        || श्री गणेशाय नमः || &nbsp;•&nbsp; || अवधूत चिंतन श्री गुरुदेव दत्त || &nbsp;•&nbsp; || श्री राघवेंद्राय नमः ||
+    </div>
+
+    <!-- Sticky Header with Language Selector -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-orange-200">
+        <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 sm:py-3 flex items-center justify-between gap-2">
+            <!-- Brand Logo & Name -->
+            <a href="#" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-orange-600 to-maroon-800 flex items-center justify-center text-white shadow-md border-2 border-amber-300 shrink-0">
+                    <span class="text-lg sm:text-2xl font-extrabold">ॐ</span>
+                </div>
+                <div class="truncate">
+                    <h1 data-i18n="brandName" class="text-base sm:text-2xl font-extrabold text-maroon-800 leading-tight group-hover:text-orange-600 transition-colors truncate">
+                        कुरवपूर यात्रा मार्गदर्शन
+                    </h1>
+                    <p data-i18n="brandTagline" class="text-xs sm:text-sm text-stone-600 font-medium truncate">
+                        भक्तिमय व सुखकर तीर्थयात्रा नियोजन
+                    </p>
+                </div>
+            </a>
+
+            <!-- Right Controls: Language Dropdown + Phone Badge + Register Button -->
+            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <!-- Language Dropdown (Default: Marathi) -->
+                <div class="flex items-center bg-amber-50 border-2 border-orange-300 rounded-xl px-2 sm:px-3 py-1.5 sm:py-2 shadow-sm">
+                    <i class="fa-solid fa-language text-orange-600 mr-1.5 text-sm sm:text-base"></i>
+                    <select id="languageSelector" onchange="changeLanguage(this.value)" aria-label="Select Language" class="bg-transparent text-maroon-900 font-extrabold text-xs sm:text-sm focus:outline-none cursor-pointer pr-1">
+                        <option value="mr" selected>मराठी</option>
+                        <option value="en">English</option>
+                        <option value="te">తెలుగు</option>
+                        <option value="kn">ಕನ್ನಡ</option>
+                    </select>
+                </div>
+
+                <!-- Contact Phone Badge -->
+                <a href="tel:+919890602271" class="hidden lg:flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-100 text-maroon-900 font-extrabold hover:bg-amber-200 transition border border-amber-300 text-sm">
+                    <i class="fa-solid fa-phone-volume text-orange-600"></i>
+                    <span>9890602271</span>
+                </a>
+
+                <!-- Desktop Free Registration CTA -->
+                <button onclick="openRegistrationModal()" class="hidden md:flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-maroon-800 text-white font-bold shadow-md hover:shadow-lg hover:from-orange-500 hover:to-maroon-700 transition cursor-pointer text-sm">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <span data-i18n="navRegisterBtn">मोफत नोंदणी</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Prominent Slogan Banner Strip -->
+    <div class="bg-gradient-to-r from-amber-100 via-orange-100 to-amber-100 border-b border-orange-300 py-2.5 px-3 text-center shadow-inner">
+        <p data-i18n="sloganText" class="text-maroon-900 font-extrabold text-xs sm:text-base md:text-lg tracking-wide">
+            ✨ आरामदायी प्रवास | अनुभवी मार्गदर्शन | सुरक्षित यात्रा
+        </p>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative spiritual-hero text-white overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-maroon-900/90 via-maroon-800/85 to-orange-900/90"></div>
+        
+        <div class="relative max-w-5xl mx-auto px-4 py-12 sm:py-16 md:py-20 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs sm:text-sm font-semibold mb-5">
+                <i class="fa-solid fa-om text-amber-400"></i>
+                <span data-i18n="heroBadge">एकत्रित ३ पडावांची यात्रा • कोणतेही नोंदणी शुल्क नाही • थेट मार्गदर्शन</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold leading-tight mb-4 text-white drop-shadow">
+                <span data-i18n="heroTitle">श्रीपाद श्रीवल्लभ कुरवपूर दर्शन यात्रा</span>
+                <span data-i18n="heroSubtitle" class="text-amber-300 text-lg sm:text-2xl md:text-3xl block mt-2 font-bold">
+                    (पिठापूरम • श्रीशैल्यम • कुरवपूर • मंत्रालयम)
+                </span>
+            </h2>
+
+            <!-- Slogan Pill inside Hero -->
+            <div class="inline-block bg-amber-400/20 border border-amber-300/50 rounded-2xl px-4 py-2 mb-5">
+                <span data-i18n="sloganText" class="text-amber-200 font-extrabold text-sm sm:text-base">
+                    ✨ आरामदायी प्रवास | अनुभवी मार्गदर्शन | सुरक्षित यात्रा
+                </span>
+            </div>
+
+            <p data-i18n="heroDesc" class="text-sm sm:text-lg text-orange-100 max-w-2xl mx-auto mb-8 leading-relaxed">
+                एकाच पवित्र यात्रेत या सर्व तीर्थक्षेत्रांचे सविस्तर दर्शन व योग्य मार्गदर्शन. आजच तुमची मोफत नाव नोंदणी करा, आमचे प्रतिनिधी तुम्हाला स्वतः फोन करून संपूर्ण माहिती देतील.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+                <button onclick="openRegistrationModal()" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 text-maroon-900 font-extrabold text-base sm:text-xl shadow-xl hover:from-amber-300 hover:to-orange-400 transition transform hover:scale-105 flex items-center justify-center gap-3 cursor-pointer">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span data-i18n="heroRegisterBtn">मोफत नोंदणी</span>
+                </button>
+                
+                <div class="w-full sm:w-auto flex gap-2.5">
+                    <a href="tel:+919890602271" class="flex-1 sm:flex-none px-5 py-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-amber-300/40 text-white font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone text-amber-300"></i>
+                        <span>9890602271</span>
+                    </a>
+                    <a id="heroWhatsappLink" href="https://wa.me/919890602271" target="_blank" class="flex-1 sm:flex-none px-5 py-4 rounded-2xl bg-green-600 hover:bg-green-500 text-white font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span data-i18n="heroWhatsappBtn">व्हॉट्सॲप</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-10 sm:mt-12 pt-8 border-t border-amber-400/20 text-xs sm:text-sm">
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/10">
+                    <i class="fa-solid fa-route text-amber-300 text-xl mb-1 block"></i>
+                    <span data-i18n="trust1" class="font-semibold">३ पवित्र पडाव एकाच यात्रेत</span>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/10">
+                    <i class="fa-solid fa-user-check text-amber-300 text-xl mb-1 block"></i>
+                    <span data-i18n="trust2" class="font-semibold">१००% मोफत नाव नोंदणी</span>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/10">
+                    <i class="fa-solid fa-phone-volume text-amber-300 text-xl mb-1 block"></i>
+                    <span data-i18n="trust3" class="font-semibold">थेट फोनद्वारे मार्गदर्शन</span>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/10">
+                    <i class="fa-solid fa-heart text-amber-300 text-xl mb-1 block"></i>
+                    <span data-i18n="trust4" class="font-semibold">ज्येष्ठ नागरिकांसाठी सोयीस्कर</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-Stop Tour Itinerary Section -->
+    <section id="itinerary" class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+        <div class="text-center mb-10">
+            <span data-i18n="itineraryBadge" class="inline-block px-4 py-1 rounded-full bg-orange-100 text-maroon-800 font-bold tracking-wide text-xs sm:text-sm mb-2 border border-orange-300">
+                संपूर्ण यात्रेचा मार्ग व दर्शन क्रम
+            </span>
+            <h2 data-i18n="itineraryHeading" class="text-2xl sm:text-4xl font-extrabold text-maroon-800 mt-1">
+                यात्रेतील ३ मुख्य पडाव व दर्शन स्थळे
+            </h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-orange-600 to-maroon-800 mx-auto mt-3 rounded-full"></div>
+            <p data-i18n="itinerarySubheading" class="text-stone-600 mt-3 max-w-2xl mx-auto text-sm sm:text-base">
+                आमच्या या संपूर्ण एकत्रित यात्रेमध्ये खालील ३ पडावांवरील सर्व पवित्र स्थळांचे दर्शन घडवले जाते:
+            </p>
+        </div>
+
+        <div class="space-y-6">
+            <!-- STOP 1: Pithapuram & Nearby Temples -->
+            <div class="bg-white rounded-3xl shadow-md border-2 border-orange-200 p-5 sm:p-7 card-lift">
+                <div class="flex items-center justify-between mb-4 pb-3 border-b border-orange-100">
+                    <div>
+                        <span data-i18n="stop1Badge" class="inline-block px-3 py-0.5 bg-orange-600 text-white text-xs font-extrabold rounded-full mb-1.5">
+                            पडाव १ • जन्मस्थान व शक्तिपीठ
+                        </span>
+                        <h3 data-i18n="stop1Title" class="text-xl sm:text-2xl font-extrabold text-maroon-900">
+                            पिठापूरम व जवळची मंदिरे
+                        </h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-solid fa-gopuram"></i>
+                    </div>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-stone-800 text-sm sm:text-base">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop1Item1">पादगया, कुक्कुटेश्वर स्वामी, पुरुहूतिका देवी व श्रीपाद श्रीवल्लभ महासंस्थान</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop1Item2">अण्णावरम (श्री सत्यनारायण स्वामी मंदिर दर्शन)</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop1Item3">द्राक्षाराम (पंचाराम क्षेत्र - श्री भीमेश्वर स्वामी मंदिर)</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop1Item4">काकीनाडा बीच (Kakinada Beach)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- STOP 2: Srisailam & Nearby Darshan -->
+            <div class="bg-white rounded-3xl shadow-md border-2 border-orange-200 p-5 sm:p-7 card-lift">
+                <div class="flex items-center justify-between mb-4 pb-3 border-b border-orange-100">
+                    <div>
+                        <span data-i18n="stop2Badge" class="inline-block px-3 py-0.5 bg-amber-600 text-white text-xs font-extrabold rounded-full mb-1.5">
+                            पडाव २ • ज्योतिर्लिंग व शक्तिपीठ
+                        </span>
+                        <h3 data-i18n="stop2Title" class="text-xl sm:text-2xl font-extrabold text-maroon-900">
+                            श्रीशैल्यम व इतर दर्शन
+                        </h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-stone-800 text-sm sm:text-base">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop2Item1">श्री मल्लिकार्जुन ज्योतिर्लिंग व भ्रमरांबा देवी मंदिर दर्शन</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop2Item2">साक्षी गणपती, पंचमठ व पाताळ गंगा नदी दर्शन</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 sm:col-span-2">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop2Item3">छत्रपती शिवाजी महाराज मंदिर आणि म्युझियम</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- STOP 3: Kuravpur, Mantralayam & Nearby Darshan -->
+            <div class="bg-white rounded-3xl shadow-md border-2 border-orange-200 p-5 sm:p-7 card-lift">
+                <div class="flex items-center justify-between mb-4 pb-3 border-b border-orange-100">
+                    <div>
+                        <span data-i18n="stop3Badge" class="inline-block px-3 py-0.5 bg-maroon-800 text-amber-200 text-xs font-extrabold rounded-full mb-1.5">
+                            पडाव ३ • दत्त तपोभूमी व गुरु राघवेंद्र क्षेत्र
+                        </span>
+                        <h3 data-i18n="stop3Title" class="text-xl sm:text-2xl font-extrabold text-maroon-900">
+                            कुरवपूर, मंत्रालयम व इतर दर्शन
+                        </h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-orange-100 text-maroon-800 flex items-center justify-center text-2xl shrink-0">
+                        <i class="fa-solid fa-om"></i>
+                    </div>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-stone-800 text-sm sm:text-base">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop3Item1">कुरवपूर श्रीपाद श्रीवल्लभ मंदिर दर्शन व अभिषेक</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop3Item2">मंथन गुडी (गुरुचरित्र दहावा अध्याय) व टेंबे स्वामी महाराज गुफा दर्शन</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop3Item3">मंत्रालयम श्री राघवेंद्र स्वामी मठ दर्शन</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-orange-600 mt-1 shrink-0"></i>
+                        <span data-i18n="stop3Item4">पंचमुखी हनुमान मंदिर दर्शन</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Other Available Pilgrimages Showcase Card -->
+        <div class="mt-10 bg-white rounded-3xl shadow-md border-2 border-amber-300 p-5 sm:p-7">
+            <div class="text-center mb-5">
+                <span data-i18n="otherToursBadge" class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-maroon-900 font-bold text-xs sm:text-sm border border-amber-300">
+                    संपूर्ण भारत व नेपाळ तीर्थयात्रा नियोजन
+                </span>
+                <h3 data-i18n="otherToursHeading" class="text-xl sm:text-2xl font-extrabold text-maroon-900 mt-2">
+                    आमच्या इतर विशेष यात्रा (नोंदणीसाठी उपलब्ध)
+                </h3>
+            </div>
+            <div id="toursShowcaseGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs sm:text-sm font-semibold text-maroon-900">
+                <!-- Dynamically populated in selected language -->
+            </div>
+            <div class="mt-5 text-center">
+                <button onclick="openRegistrationModal()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-orange-600 to-maroon-800 hover:from-orange-500 hover:to-maroon-700 text-white font-extrabold text-sm sm:text-base shadow-md transition cursor-pointer inline-flex items-center gap-2">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span data-i18n="selectTourCta">यापैकी कोणत्याही यात्रेसाठी नोंदणी करा</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mid-page CTA -->
+        <div class="mt-8 bg-gradient-to-r from-maroon-900 to-orange-800 rounded-3xl p-6 text-white flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg border-2 border-amber-400/50">
+            <p data-i18n="midCtaText" class="font-bold text-center sm:text-left text-base sm:text-lg text-amber-100">
+                या पवित्र यात्रेत सहभागी होण्यासाठी आजच मोफत नाव नोंदवा!
+            </p>
+            <button onclick="openRegistrationModal()" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-maroon-900 font-extrabold text-sm sm:text-base shadow transition shrink-0 cursor-pointer flex items-center justify-center gap-2">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span data-i18n="heroRegisterBtn">मोफत नोंदणी</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Direct Contact Card -->
+    <section class="max-w-5xl mx-auto px-4 py-6">
+        <div class="bg-amber-100/90 border-2 border-amber-300 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <h3 data-i18n="contactHeading" class="text-xl sm:text-2xl font-extrabold text-maroon-900">थेट फोनवर माहिती हवी आहे का?</h3>
+                <p data-i18n="contactSubheading" class="text-stone-700 mt-1 text-sm sm:text-base">
+                    यात्रेच्या तारखा, नियोजन आणि कुटुंबाच्या बुकिंगसाठी आम्हाला थेट कॉल किंवा व्हॉट्सॲप करा.
+                </p>
+                <p class="text-xs sm:text-sm font-semibold text-maroon-800 mt-2">
+                    <i class="fa-solid fa-envelope text-orange-600 mr-1.5"></i>upgandhe@gmail.com
+                </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+                <a href="tel:+919890602271" class="px-6 py-3.5 rounded-xl bg-maroon-800 hover:bg-maroon-900 text-white font-bold text-base flex items-center justify-center gap-2.5 shadow">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>9890602271</span>
+                </a>
+                <a href="https://wa.me/919890602271" target="_blank" class="px-6 py-3.5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-base flex items-center justify-center gap-2.5 shadow">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-maroon-900 text-orange-100 mt-10 pt-10 pb-28 md:pb-10 border-t-4 border-amber-500">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-orange-500 to-amber-400 text-maroon-900 flex items-center justify-center text-2xl font-extrabold mx-auto mb-3 shadow">
+                ॐ
+            </div>
+            <h3 data-i18n="brandName" class="text-xl sm:text-2xl font-extrabold text-white">कुरवपूर यात्रा मार्गदर्शन</h3>
+            <p data-i18n="sloganText" class="text-amber-300 font-bold text-sm sm:text-base mt-2">
+                ✨ आरामदायी प्रवास | अनुभवी मार्गदर्शन | सुरक्षित यात्रा
+            </p>
+            <p data-i18n="footerSubtitle" class="text-amber-200/90 text-xs sm:text-sm mt-1 font-medium">
+                श्रीपाद श्रीवल्लभ कुरवपूर दर्शन यात्रा (पिठापूरम • श्रीशैल्यम • कुरवपूर • मंत्रालयम)
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4 mt-4 text-xs sm:text-sm text-amber-100 font-medium">
+                <a href="tel:+919890602271" class="hover:text-amber-300 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span>+91 9890602271</span>
+                </a>
+                <span class="text-amber-500/60">•</span>
+                <a href="mailto:upgandhe@gmail.com" class="hover:text-amber-300 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-amber-400"></i>
+                    <span>upgandhe@gmail.com</span>
+                </a>
+            </div>
+            <p class="mt-4 text-xs sm:text-sm text-orange-200/80" data-i18n="copyright">
+                © २०२६ कुरवपूर यात्रा मार्गदर्शन. सर्व हक्क राखीव.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom Mobile Bar -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t-2 border-orange-300 shadow-[0_-4px_12px_rgba(0,0,0,0.1)] px-2.5 py-2 flex items-center gap-2">
+        <a href="tel:+919890602271" class="py-3 px-3 rounded-xl bg-maroon-800 text-white font-bold text-center text-xs flex items-center justify-center gap-1.5 shadow shrink-0">
+            <i class="fa-solid fa-phone"></i>
+            <span>9890602271</span>
+        </a>
+        <a id="mobileWhatsappBarLink" href="https://wa.me/919890602271" target="_blank" aria-label="WhatsApp" class="py-3 px-3.5 rounded-xl bg-green-600 text-white font-bold text-center text-base flex items-center justify-center shadow shrink-0">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <button onclick="openRegistrationModal()" class="flex-1 py-3 px-3 rounded-xl bg-gradient-to-r from-orange-600 to-maroon-800 text-white font-extrabold text-center text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow cursor-pointer">
+            <i class="fa-solid fa-clipboard-list"></i>
+            <span data-i18n="navRegisterBtn">मोफत नोंदणी</span>
+        </button>
+    </div>
+
+    <!-- ====================================================================== -->
+    <!-- REGISTRATION MODAL (Google Sheets + Email + WhatsApp + SMS Integrated) -->
+    <!-- ====================================================================== -->
+    <div id="registrationModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border-2 border-amber-400 overflow-hidden my-auto">
+            <!-- Modal Header -->
+            <div class="bg-gradient-to-r from-maroon-900 to-orange-700 px-5 py-4 text-white flex items-center justify-between">
+                <div>
+                    <span data-i18n="formBadge" class="text-[11px] font-extrabold bg-amber-400 text-maroon-900 px-2.5 py-0.5 rounded-full uppercase">
+                        १००% मोफत नोंदणी
+                    </span>
+                    <h3 data-i18n="modalHeading" class="text-lg sm:text-xl font-extrabold mt-1">
+                        यात्रा नाव नोंदणी फॉर्म
+                    </h3>
+                </div>
+                <button onclick="closeRegistrationModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white text-lg cursor-pointer shrink-0">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-5 sm:p-6">
+                <form id="yatraRegForm" onsubmit="handleMultiChannelSubmit(event)" class="space-y-4">
+                    <!-- Tour Name Dropdown (All 12 Tours) -->
+                    <div>
+                        <label class="block text-maroon-900 font-bold mb-1 text-sm">
+                            <span data-i18n="labelYatra">यात्रेचे नाव निवडा</span> <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-orange-600">
+                                <i class="fa-solid fa-om"></i>
+                            </span>
+                            <select id="regYatra" name="yatraName" required class="w-full pl-10 pr-3.5 py-3 rounded-xl border-2 border-orange-300 focus:border-orange-600 focus:outline-none bg-amber-50 text-maroon-900 font-bold text-xs sm:text-sm">
+                                <option value="tour1" selected>🛕 पिठापूर • कुरवपूर • मंत्रालय • गाणगापूर</option>
+                                <option value="tour2">🛕 श्रीशैल्यम • तिरुपती • रामेश्वरम • कन्याकुमारी</option>
+                                <option value="tour3">🛕 काशी • अयोध्या • प्रयागराज • गया • बोधगया</option>
+                                <option value="tour4">🛕 बद्रीनाथ • केदारनाथ • गंगोत्री • यमुनोत्री</option>
+                                <option value="tour5">🛕 उज्जैन • ओंकारेश्वर • महाकाल</option>
+                                <option value="tour6">🛕 सोमनाथ • द्वारका • गिरनार</option>
+                                <option value="tour7">🛕 जगन्नाथपुरी • कोणार्क • भुवनेश्वर</option>
+                                <option value="tour8">🛕 हरिद्वार • ऋषिकेश • अमरनाथ • वैष्णोदेवी</option>
+                                <option value="tour9">🛕 लुंबिनी • पोखरा • काठमांडू • मुक्तिनाथ</option>
+                                <option value="tour10">🛕 कोचिन • मुन्नार • टेकडी • आलेपी</option>
+                                <option value="tour11">🛕 कामाख्या देवी यात्रा</option>
+                                <option value="tour12">🛕 आसाम • मेघालय • अरुणाचल प्रदेश यात्रा</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Person's Name -->
+                    <div>
+                        <label class="block text-maroon-900 font-bold mb-1 text-sm">
+                            <span data-i18n="labelName">व्यक्तीचे नाव</span> <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-orange-600">
+                                <i class="fa-solid fa-user"></i>
+                            </span>
+                            <input type="text" id="regName" name="fullName" data-i18n-placeholder="placeholderName" required placeholder="उदा. रमेश देशमुख" 
+                                class="w-full pl-10 pr-3.5 py-3 rounded-xl border-2 border-orange-200 focus:border-orange-600 focus:outline-none bg-orange-50/40 text-stone-900 font-medium text-sm sm:text-base">
+                        </div>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div>
+                        <label class="block text-maroon-900 font-bold mb-1 text-sm">
+                            <span data-i18n="labelMobile">फोन नंबर</span> <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-orange-600">
+                                <i class="fa-solid fa-phone"></i>
+                            </span>
+                            <input type="tel" id="regMobile" name="mobile" data-i18n-placeholder="placeholderMobile" required pattern="[0-9]{10}" maxlength="10" placeholder="१० अंकी फोन नंबर टाका" 
+                                class="w-full pl-10 pr-3.5 py-3 rounded-xl border-2 border-orange-200 focus:border-orange-600 focus:outline-none bg-orange-50/40 text-stone-900 font-medium text-sm sm:text-base">
+                        </div>
+                    </div>
+
+                    <!-- When do you plan to travel? -->
+                    <div>
+                        <label class="block text-maroon-900 font-bold mb-1 text-sm">
+                            <span data-i18n="labelTimeframe">कधी यात्रा करणार</span> <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-orange-600">
+                                <i class="fa-solid fa-calendar-days"></i>
+                            </span>
+                            <select id="regTimeframe" name="timeframe" required class="w-full pl-10 pr-3.5 py-3 rounded-xl border-2 border-orange-300 focus:border-orange-600 focus:outline-none bg-amber-50 text-maroon-900 font-bold text-sm sm:text-base">
+                                <option value="thisMonth">या महिन्यात</option>
+                                <option value="nextMonth" selected>पुढील महिन्यात</option>
+                                <option value="within3Months">येत्या २-३ महिन्यांत</option>
+                                <option value="holidays">सुट्ट्यांमध्ये</option>
+                                <option value="flexible">तारीख निश्चित झाल्यावर</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Status Banner -->
+                    <div id="statusBanner" class="hidden rounded-xl p-3 text-xs sm:text-sm font-semibold text-center border"></div>
+
+                    <!-- Primary Action: Google Sheet + Email + WhatsApp -->
+                    <button type="submit" id="primarySubmitBtn" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-green-600 to-emerald-700 hover:from-green-500 hover:to-emerald-600 text-white font-extrabold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2.5 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span data-i18n="submitPrimaryBtn">WhatsApp व Email द्वारे नोंदणी करा</span>
+                    </button>
+
+                    <!-- Secondary Action: SMS -->
+                    <button type="button" onclick="handleSmsSubmit()" class="w-full py-3 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-400 text-maroon-900 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-comment-sms text-base text-orange-600"></i>
+                        <span data-i18n="submitSmsBtn">किंवा SMS द्वारे पाठवा (Send via SMS)</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // CONFIGURATION: Paste your Google Apps Script Web App URL inside quotes below
+        // Example: const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycb.../exec";
+        // =========================================================================
+        const GOOGLE_SHEET_URL = "";
+
+        const OWNER_PHONE = "9890602271";
+        const OWNER_EMAIL = "upgandhe@gmail.com";
+        let currentLang = "mr";
+
+        const i18n = {
+            mr: {
+                pageTitle: "कुरवपूर यात्रा मार्गदर्शन | श्रीपाद श्रीवल्लभ कुरवपूर दर्शन यात्रा",
+                topMantra: "|| श्री गणेशाय नमः || &nbsp;•&nbsp; || अवधूत चिंतन श्री गुरुदेव दत्त || &nbsp;•&nbsp; || श्री राघवेंद्राय नमः ||",
+                brandName: "कुरवपूर यात्रा मार्गदर्शन",
+                brandTagline: "भक्तिमय व सुखकर तीर्थयात्रा नियोजन",
+                sloganText: "✨ आरामदायी प्रवास | अनुभवी मार्गदर्शन | सुरक्षित यात्रा",
+                navRegisterBtn: "मोफत नोंदणी",
+                heroBadge: "एकत्रित ३ पडावांची यात्रा • कोणतेही नोंदणी शुल्क नाही • थेट मार्गदर्शन",
+                heroTitle: "श्रीपाद श्रीवल्लभ कुरवपूर दर्शन यात्रा",
+                heroSubtitle: "(पिठापूरम • श्रीशैल्यम • कुरवपूर • मंत्रालयम)",
+                heroDesc: "एकाच पवित्र यात्रेत या सर्व तीर्थक्षेत्रांचे सविस्तर दर्शन व योग्य मार्गदर्शन. आजच तुमची मोफत नाव नोंदणी करा, आमचे प्रतिनिधी तुम्हाला स्वतः फोन करून संपूर्ण माहिती देतील.",
+                heroRegisterBtn: "मोफत नोंदणी",
+                heroWhatsappBtn: "व्हॉट्सॲप",
+                trust1: "३ पवित्र पडाव एकाच यात्रेत",
+                trust2: "१००% मोफत नाव नोंदणी",
+                trust3: "थेट फोनद्वारे मार्गदर्शन",
+                trust4: "ज्येष्ठ नागरिकांसाठी सोयीस्कर",
+                itineraryBadge: "संपूर्ण यात्रेचा मार्ग व दर्शन क्रम",
+                itineraryHeading: "यात्रेतील ३ मुख्य पडाव व दर्शन स्थळे",
+                itinerarySubheading: "आमच्या या संपूर्ण एकत्रित यात्रेमध्ये खालील ३ पडावांवरील सर्व पवित्र स्थळांचे दर्शन घडवले जाते:",
+                stop1Badge: "पडाव १ • जन्मस्थान व शक्तिपीठ",
+                stop1Title: "पिठापूरम व जवळची मंदिरे",
+                stop1Item1: "पादगया, कुक्कुटेश्वर स्वामी, पुरुहूतिका देवी व श्रीपाद श्रीवल्लभ महासंस्थान",
+                stop1Item2: "अण्णावरम (श्री सत्यनारायण स्वामी मंदिर दर्शन)",
+                stop1Item3: "द्राक्षाराम (पंचाराम क्षेत्र - श्री भीमेश्वर स्वामी मंदिर)",
+                stop1Item4: "काकीनाडा बीच (Kakinada Beach)",
+                stop2Badge: "पडाव २ • ज्योतिर्लिंग व शक्तिपीठ",
+                stop2Title: "श्रीशैल्यम व इतर दर्शन",
+                stop2Item1: "श्री मल्लिकार्जुन ज्योतिर्लिंग व भ्रमरांबा देवी मंदिर दर्शन",
+                stop2Item2: "साक्षी गणपती, पंचमठ व पाताळ गंगा नदी दर्शन",
+                stop2Item3: "छत्रपती शिवाजी महाराज मंदिर आणि म्युझियम",
+                stop3Badge: "पडाव ३ • दत्त तपोभूमी व गुरु राघवेंद्र क्षेत्र",
+                stop3Title: "कुरवपूर, मंत्रालयम व इतर दर्शन",
+                stop3Item1: "कुरवपूर श्रीपाद श्रीवल्लभ मंदिर दर्शन व अभिषेक",
+                stop3Item2: "मंथन गुडी (गुरुचरित्र दहावा अध्याय) व टेंबे स्वामी महाराज गुफा दर्शन",
+                stop3Item3: "मंत्रालयम श्री राघवेंद्र स्वामी मठ दर्शन",
+                stop3Item4: "पंचमुखी हनुमान मंदिर दर्शन",
+                otherToursBadge: "संपूर्ण भारत व नेपाळ तीर्थयात्रा नियोजन",
+                otherToursHeading: "आमच्या इतर विशेष यात्रा (नोंदणीसाठी उपलब्ध)",
+                selectTourCta: "यापैकी कोणत्याही यात्रेसाठी नोंदणी करा",
+                midCtaText: "या पवित्र यात्रेत सहभागी होण्यासाठी आजच मोफत नाव नोंदवा!",
+                contactHeading: "थेट फोनवर माहिती हवी आहे का?",
+                contactSubheading: "यात्रेच्या तारखा, नियोजन आणि कुटुंबाच्या बुकिंगसाठी आम्हाला थेट कॉल किंवा व्हॉट्सॲप करा.",
+                footerSubtitle: "श्रीपाद श्रीवल्लभ कुरवपूर दर्शन यात्रा (पिठापूरम • श्रीशैल्यम • कुरवपूर • मंत्रालयम)",
+                copyright: "© २०२६ कुरवपूर यात्रा मार्गदर्शन. सर्व हक्क राखीव.",
+                formBadge: "१००% मोफत नोंदणी",
+                modalHeading: "यात्रा नाव नोंदणी फॉर्म",
+                labelYatra: "यात्रेचे नाव निवडा",
+                yatras: {
+                    tour1: "🛕 पिठापूर • कुरवपूर • मंत्रालय • गाणगापूर",
+                    tour2: "🛕 श्रीशैल्यम • तिरुपती • रामेश्वरम • कन्याकुमारी",
+                    tour3: "🛕 काशी • अयोध्या • प्रयागराज • गया • बोधगया",
+                    tour4: "🛕 बद्रीनाथ • केदारनाथ • गंगोत्री • यमुनोत्री",
+                    tour5: "🛕 उज्जैन • ओंकारेश्वर • महाकाल",
+                    tour6: "🛕 सोमनाथ • द्वारका • गिरनार",
+                    tour7: "🛕 जगन्नाथपुरी • कोणार्क • भुवनेश्वर",
+                    tour8: "🛕 हरिद्वार • ऋषिकेश • अमरनाथ • वैष्णोदेवी",
+                    tour9: "🛕 लुंबिनी • पोखरा • काठमांडू • मुक्तिनाथ",
+                    tour10: "🛕 कोचिन • मुन्नार • टेकडी • आलेपी",
+                    tour11: "🛕 कामाख्या देवी यात्रा",
+                    tour12: "🛕 आसाम • मेघालय • अरुणाचल प्रदेश यात्रा"
+                },
+                labelName: "व्यक्तीचे नाव",
+                placeholderName: "उदा. रमेश देशमुख",
+                labelMobile: "फोन नंबर",
+                placeholderMobile: "१० अंकी फोन नंबर टाका",
+                labelTimeframe: "कधी यात्रा करणार",
+                timeframes: {
+                    thisMonth: "या महिन्यात",
+                    nextMonth: "पुढील महिन्यात",
+                    within3Months: "येत्या २-३ महिन्यांत",
+                    holidays: "सुट्ट्यांमध्ये",
+                    flexible: "तारीख निश्चित झाल्यावर"
+                },
+                msgLabels: {
+                    yatra: "यात्रेचे नाव",
+                    name: "व्यक्तीचे नाव",
+                    phone: "फोन नंबर",
+                    period: "कधी यात्रा करणार"
+                },
+                submitPrimaryBtn: "WhatsApp व Email द्वारे नोंदणी करा",
+                submitSmsBtn: "किंवा SMS द्वारे पाठवा (Send via SMS)",
+                sendingStatus: "नोंदणी माहिती जतन केली जात आहे व WhatsApp उघडत आहे...",
+                sentStatus: "तुमची नोंदणी जतन झाली आहे व WhatsApp उघडले आहे! आम्ही लवकरच कॉल करू.",
+                validationError: "कृपया तुमचे नाव आणि १० अंकी फोन नंबर बरोबर टाका."
+            },
+            en: {
+                pageTitle: "Kuravpur Yatra Margdarshan | Shripad Shrivallabh Kuravpur Darshan Yatra",
+                topMantra: "|| Sri Ganeshaya Namah || &nbsp;•&nbsp; || Avadhoota Chintana Sri Gurudeva Datta || &nbsp;•&nbsp; || Sri Raghavendraya Namah ||",
+                brandName: "Kuravpur Yatra Margdarshan",
+                brandTagline: "Devotional & Comfortable Pilgrimage Guidance",
+                sloganText: "✨ Comfortable Travel | Experienced Guidance | Safe Yatra",
+                navRegisterBtn: "Free Registration",
+                heroBadge: "Unified 3-Stop Pilgrimage • Zero Registration Fee • Direct Guidance",
+                heroTitle: "Shripad Shrivallabh Kuravpur Darshan Yatra",
+                heroSubtitle: "(Pithapuram • Srisailam • Kuravpur • Mantralayam)",
+                heroDesc: "Experience divine darshan across all sacred shrines in one peaceful, well-guided tour. Register your name for free today—our representative will call you back with full tour details.",
+                heroRegisterBtn: "Free Registration",
+                heroWhatsappBtn: "WhatsApp",
+                trust1: "3 Sacred Stops in One Tour",
+                trust2: "100% Free Name Registration",
+                trust3: "Direct Callback Guidance",
+                trust4: "Senior Citizen Friendly",
+                itineraryBadge: "Complete Tour Sequence",
+                itineraryHeading: "3 Sacred Stops of the Yatra",
+                itinerarySubheading: "Our unified pilgrimage covers all the following holy temples and sacred landmarks in a comfortable 3-stop sequence:",
+                stop1Badge: "Stop 1 • Birthplace & Shaktipeeth",
+                stop1Title: "Pithapuram & Nearby Temples",
+                stop1Item1: "Padagaya, Kukkuteshwara Swamy, Puruhutika Devi & Sripada Srivallabha Mahasamsthanam",
+                stop1Item2: "Annavaram (Sri Veera Venkata Satyanarayana Swamy Temple)",
+                stop1Item3: "Draksharamam (Pancharama Kshetra - Sri Bhimeswara Swamy Temple)",
+                stop1Item4: "Kakinada Beach",
+                stop2Badge: "Stop 2 • Jyotirlinga & Shaktipeeth",
+                stop2Title: "Srisailam & Nearby Darshan",
+                stop2Item1: "Sri Mallikarjuna Jyotirlinga & Bhramaramba Devi Temple",
+                stop2Item2: "Sakshi Ganapati, Panchamathas & Patala Ganga River",
+                stop2Item3: "Chhatrapati Shivaji Maharaj Temple & Museum",
+                stop3Badge: "Stop 3 • Datta Tapobhoomi & Guru Raghavendra Kshetra",
+                stop3Title: "Kuravpur, Mantralayam & Nearby Darshan",
+                stop3Item1: "Kuravpur Sripada Srivallabha Temple Darshan & Abhishek",
+                stop3Item2: "Manthan Gudi (Gurucharitra Chapter 10) & Tembe Swami Cave",
+                stop3Item3: "Mantralayam Shri Raghavendra Swami Mutt Darshan",
+                stop3Item4: "Panchamukhi Anjaneya Swami Temple",
+                otherToursBadge: "All India & Nepal Pilgrimage Tours",
+                otherToursHeading: "Our Other Special Yatras (Open for Registration)",
+                selectTourCta: "Register for Any of These Tours",
+                midCtaText: "Book your seat in this sacred pilgrimage today with zero registration fee!",
+                contactHeading: "Need Direct Guidance Over Phone?",
+                contactSubheading: "Call or WhatsApp us directly for tour dates, itinerary, and family booking assistance.",
+                footerSubtitle: "Shripad Shrivallabh Kuravpur Darshan Yatra (Pithapuram • Srisailam • Kuravpur • Mantralayam)",
+                copyright: "© 2026 Kuravpur Yatra Margdarshan. All Rights Reserved.",
+                formBadge: "100% Free Registration",
+                modalHeading: "Yatra Registration Form",
+                labelYatra: "Select Yatra",
+                yatras: {
+                    tour1: "🛕 Pithapuram • Kuravpur • Mantralayam • Ganagapur",
+                    tour2: "🛕 Srisailam • Tirupati • Rameshwaram • Kanyakumari",
+                    tour3: "🛕 Kashi • Ayodhya • Prayagraj • Gaya • Bodhgaya",
+                    tour4: "🛕 Badrinath • Kedarnath • Gangotri • Yamunotri",
+                    tour5: "🛕 Ujjain • Omkareshwar • Mahakal",
+                    tour6: "🛕 Somnath • Dwarka • Girnar",
+                    tour7: "🛕 Jagannath Puri • Konark • Bhubaneswar",
+                    tour8: "🛕 Haridwar • Rishikesh • Amarnath • Vaishno Devi",
+                    tour9: "🛕 Lumbini • Pokhara • Kathmandu • Muktinath",
+                    tour10: "🛕 Cochin • Munnar • Thekkady • Alleppey",
+                    tour11: "🛕 Kamakhya Devi Yatra",
+                    tour12: "🛕 Assam • Meghalaya • Arunachal Pradesh Yatra"
+                },
+                labelName: "Person's Name",
+                placeholderName: "e.g. Ramesh Deshmukh",
+                labelMobile: "Phone Number",
+                placeholderMobile: "Enter 10-digit mobile number",
+                labelTimeframe: "When do you plan to travel?",
+                timeframes: {
+                    thisMonth: "This Month",
+                    nextMonth: "Next Month",
+                    within3Months: "Within 2-3 Months",
+                    holidays: "During Holidays",
+                    flexible: "Once Dates Are Finalized"
+                },
+                msgLabels: {
+                    yatra: "Yatra Name",
+                    name: "Person Name",
+                    phone: "Phone Number",
+                    period: "Travel Plan"
+                },
+                submitPrimaryBtn: "Register via WhatsApp & Email",
+                submitSmsBtn: "Or Send via SMS",
+                sendingStatus: "Saving registration details & opening WhatsApp...",
+                sentStatus: "Registration saved & WhatsApp opened! We will call you soon.",
+                validationError: "Please enter your valid Name and 10-digit Phone Number first."
+            },
+            te: {
+                pageTitle: "కురవపూర్ యాత్రా మార్గదర్శన్ | శ్రీపాద శ్రీవల్లభ కురవపూర్ దర్శన యాత్ర",
+                topMantra: "|| శ్రీ గణేశాయ నమః || &nbsp;•&nbsp; || అవధూత చింతన శ్రీ గురుదేవ దత్త || &nbsp;•&nbsp; || శ్రీ రాఘవేంద్రాయ నమః ||",
+                brandName: "కురవపూర్ యాత్రా మార్గదర్శన్",
+                brandTagline: "భక్తిప్రదమైన మరియు సౌకర్యవంతమైన తీర్థయాత్ర మార్గదర్శకత్వం",
+                sloganText: "✨ సౌకర్యవంతమైన ప్రయాణం | అనుభవజ్ఞుల మార్గదర్శకత్వం | సురక్షిత యాత్ర",
+                navRegisterBtn: "ఉచిత నమోదు",
+                heroBadge: "3 మజిలీల ఏకీకృత యాత్ర • నమోదు రుసుము లేదు • నేరుగా మార్గదర్శకత్వం",
+                heroTitle: "శ్రీపాద శ్రీవల్లభ కురవపూర్ దర్శన యాత్ర",
+                heroSubtitle: "(పిఠాపురం • శ్రీశైలం • కురవపూర్ • మంత్రాలయం)",
+                heroDesc: "ఒకే ప్రశాంతమైన యాత్రలో ఈ దివ్య క్షేత్రాలన్నింటినీ దర్శించుకోండి. ఈరోజే ఉచితంగా మీ పేరు నమోదు చేసుకోండి—మా ప్రతినిధి మీకు ఫోన్ చేసి పూర్తి వివరాలు అందిస్తారు.",
+                heroRegisterBtn: "ఉచిత నమోదు",
+                heroWhatsappBtn: "వాట్సాప్",
+                trust1: "ఒకే యాత్రలో 3 పవిత్ర మజిలీలు",
+                trust2: "100% ఉచిత పేరు నమోదు",
+                trust3: "నేరుగా ఫోన్ ద్వారా మార్గదర్శకత్వం",
+                trust4: "సీనియర్ సిటిజన్లకు అనుకూలం",
+                itineraryBadge: "సంపూర్ణ యాత్ర క్రమం",
+                itineraryHeading: "యాత్రలోని 3 ముఖ్య మజిలీలు",
+                itinerarySubheading: "మా ఏకీకృత తీర్థయాత్రలో క్రింది 3 మజిలీలలోని అన్ని పవిత్ర దేవాలయాల దర్శనం ఉంటుంది:",
+                stop1Badge: "మజిలీ 1 • జన్మస్థలం & శక్తిపీఠం",
+                stop1Title: "పిఠాపురం & సమీప దేవాలయాలు",
+                stop1Item1: "పాదగయ, కుక్కుటేశ్వర స్వామి, పురుహూతికా దేవి & శ్రీపాద శ్రీవల్లభ మహాసంస్థానం",
+                stop1Item2: "అన్నవరం (శ్రీ సత్యనారాయణ స్వామి ఆలయ దర్శనం)",
+                stop1Item3: "ద్రాక్షారామం (పంచారామ క్షేత్రం - శ్రీ భీమేశ్వర స్వామి ఆలయం)",
+                stop1Item4: "కాకినాడ బీచ్ (Kakinada Beach)",
+                stop2Badge: "మజిలీ 2 • జ్యోతిర్లింగం & శక్తిపీఠం",
+                stop2Title: "శ్రీశైలం & ఇతర దర్శనాలు",
+                stop2Item1: "శ్రీ మల్లికార్జున జ్యోతిర్లింగం & భ్రమరాంబ దేవి ఆలయ దర్శనం",
+                stop2Item2: "సాక్షి గణపతి, పంచమఠాలు & పాతాళగంగ నది దర్శనం",
+                stop2Item3: "ఛత్రపతి శివాజీ మహారాజ్ ఆలయం మరియు మ్యూజియం",
+                stop3Badge: "మజిలీ 3 • దత్త తపోభూమి & గురు రాఘవేంద్ర క్షేత్రం",
+                stop3Title: "కురవపూర్, మంత్రాలయం & ఇతర క్షేత్రాలు",
+                stop3Item1: "కురవపూర్ శ్రీపాద శ్రీవల్లభ ఆలయ దర్శనం & అభిషేకం",
+                stop3Item2: "మంథనగుడి (గురుచరిత్ర 10వ అధ్యాయం) & టెంబే స్వామి గుహ దర్శనం",
+                stop3Item3: "మంత్రాలయం శ్రీ రాఘవేంద్ర స్వామి మఠం దర్శనం",
+                stop3Item4: "పంచముఖి ఆంజనేయ స్వామి ఆలయ దర్శనం",
+                otherToursBadge: "సంపూర్ణ భారతదేశం & నేపాల్ తీర్థయాత్రలు",
+                otherToursHeading: "మా ఇతర ప్రత్యేక యాత్రలు (నమోదుకు అందుబాటులో ఉన్నాయి)",
+                selectTourCta: "ఈ యాత్రలలో దేనికైనా ఇప్పుడే నమోదు చేసుకోండి",
+                midCtaText: "ఈరోజే ఎటువంటి నమోదు రుసుము లేకుండా ఈ పవిత్ర యాత్రలో మీ సీటును బుక్ చేసుకోండి!",
+                contactHeading: "ఫోన్‌లో నేరుగా మార్గదర్శకత్వం కావాలా?",
+                contactSubheading: "యాత్ర తేదీలు మరియు కుటుంబ బుకింగ్ సహాయం కోసం మాకు నేరుగా కాల్ లేదా వాట్సాప్ చేయండి.",
+                footerSubtitle: "శ్రీపాద శ్రీవల్లభ కురవపూర్ దర్శన యాత్ర (పిఠాపురం • శ్రీశైలం • కురవపూర్ • మంత్రాలయం)",
+                copyright: "© 2026 కురవపూర్ యాత్రా మార్గదర్శన్. సర్వ హక్కులు ప్రత్యేకించబడినవి.",
+                formBadge: "100% ఉచిత నమోదు",
+                modalHeading: "యాత్ర నమోదు ఫారమ్",
+                labelYatra: "యాత్ర పేరు ఎంచుకోండి",
+                yatras: {
+                    tour1: "🛕 పిఠాపురం • కురవపూర్ • మంత్రాలయం • గాణగాపూర్",
+                    tour2: "🛕 శ్రీశైలం • తిరుపతి • రామేశ్వరం • కన్యాకుమారి",
+                    tour3: "🛕 కాశీ • అయోధ్య • ప్రయాగ్‌రాజ్ • గయ • బోధగయ",
+                    tour4: "🛕 బద్రీనాథ్ • కేదార్‌నాథ్ • గంగోత్రి • యమునోత్రి",
+                    tour5: "🛕 ఉజ్జయిని • ఓంకారేశ్వర్ • మహాకాల్",
+                    tour6: "🛕 సోమనాథ్ • ద్వారక • గిర్నార్",
+                    tour7: "🛕 జగన్నాథ్ పూరి • కోణార్క్ • భువనేశ్వర్",
+                    tour8: "🛕 హరిద్వార్ • రిషికేశ్ • అమర్‌నాథ్ • వైష్ణోదేవి",
+                    tour9: "🛕 లుంబిని • పోఖారా • ఖాట్మండు • ముక్తినాథ్",
+                    tour10: "🛕 కొచ్చిన్ • మున్నార్ • తేక్కడి • అలెప్పీ",
+                    tour11: "🛕 కామాఖ్య దేవి యాత్ర",
+                    tour12: "🛕 అస్సాం • మేఘాలయ • అరుణాచల్ ప్రదేశ్ యాత్ర"
+                },
+                labelName: "వ్యక్తి పేరు",
+                placeholderName: "ఉదా. రమేష్ దేశ్‌ముఖ్",
+                labelMobile: "ఫోన్ నంబర్",
+                placeholderMobile: "10 అంకెల ఫోన్ నంబర్ నమోదు చేయండి",
+                labelTimeframe: "ఎప్పుడు యాత్ర చేస్తారు",
+                timeframes: {
+                    thisMonth: "ఈ నెలలో",
+                    nextMonth: "వచ్చే నెలలో",
+                    within3Months: "2-3 నెలల్లోపు",
+                    holidays: "సెలవులలో",
+                    flexible: "తేదీ ఖరారైన తర్వాత"
+                },
+                msgLabels: {
+                    yatra: "యాత్ర పేరు",
+                    name: "వ్యక్తి పేరు",
+                    phone: "ఫోన్ నంబర్",
+                    period: "ఎప్పుడు యాత్ర చేస్తారు"
+                },
+                submitPrimaryBtn: "WhatsApp & Email ద్వారా నమోదు చేయండి",
+                submitSmsBtn: "లేదా SMS ద్వారా పంపండి (Send via SMS)",
+                sendingStatus: "నమోదు వివరాలు సేవ్ చేయబడుతున్నాయి & WhatsApp తెరవబడుతోంది...",
+                sentStatus: "నమోదు వివరాలు సేవ్ చేయబడ్డాయి & WhatsApp తెరవబడింది! మేము త్వరలోనే కాల్ చేస్తాము.",
+                validationError: "దయచేసి ముందుగా మీ పేరు మరియు 10 అంకెల ఫోన్ నంబర్ నమోదు చేయండి."
+            },
+            kn: {
+                pageTitle: "ಕುರವಪುರ ಯಾತ್ರಾ ಮಾರ್ಗದರ್ಶನ | ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭ ಕುರವಪುರ ದರ್ಶನ ಯಾತ್ರೆ",
+                topMantra: "|| ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ || &nbsp;•&nbsp; || ಅವಧೂತ ಚಿಂತನ ಶ್ರೀ ಗುರುದೇವ ದತ್ತ || &nbsp;•&nbsp; || ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ ನಮಃ ||",
+                brandName: "ಕುರವಪುರ ಯಾತ್ರಾ ಮಾರ್ಗದರ್ಶನ",
+                brandTagline: "ಭಕ್ತಿಪೂರ್ವಕ ಮತ್ತು ಸುಖಕರ ತೀರ್ಥಯಾತ್ರೆ ಮಾರ್ಗದರ್ಶನ",
+                sloganText: "✨ ಆರಾಮದಾಯಕ ಪ್ರಯಾಣ | ಅನುಭವಿ ಮಾರ್ಗದರ್ಶನ | ಸುರಕ್ಷಿತ ಯಾತ್ರೆ",
+                navRegisterBtn: "ಉಚಿತ ನೋಂದಣಿ",
+                heroBadge: "3 ನಿಲ್ದಾಣಗಳ ಏಕೀಕೃತ ಯಾತ್ರೆ • ನೋಂದಣಿ ಶುಲ್ಕವಿಲ್ಲ • ನೇರ ಮಾರ್ಗದರ್ಶನ",
+                heroTitle: "ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭ ಕುರವಪುರ ದರ್ಶನ ಯಾತ್ರೆ",
+                heroSubtitle: "(ಪಿಠಾಪುರಂ • ಶ್ರೀಶೈಲಂ • ಕುರವಪುರ • ಮಂತ್ರಾಲಯಂ)",
+                heroDesc: "ಒಂದೇ ಶಾಂತಿಯುತ ಯಾತ್ರೆಯಲ್ಲಿ ಈ ಎಲ್ಲಾ ಪವಿತ್ರ ಕ್ಷೇತ್ರಗಳ ದರ್ಶನ ಪಡೆಯಿರಿ. ಇಂದೇ ಉಚಿತವಾಗಿ ನಿಮ್ಮ ಹೆಸರನ್ನು ನೋಂದಾಯಿಸಿ—ನಮ್ಮ ಪ್ರತಿನಿಧಿಗಳು ನಿಮಗೆ ಕರೆ ಮಾಡಿ ಸಂಪೂರ್ಣ ಮಾಹಿತಿ ನೀಡುತ್ತಾರೆ.",
+                heroRegisterBtn: "ಉಚಿತ ನೋಂದಣಿ",
+                heroWhatsappBtn: "ವಾಟ್ಸಾಪ್",
+                trust1: "ಒಂದೇ ಯಾತ್ರೆಯಲ್ಲಿ 3 ಪವಿತ್ರ ನಿಲ್ದಾಣಗಳು",
+                trust2: "100% ಉಚಿತ ಹೆಸರು ನೋಂದಣಿ",
+                trust3: "ನೇರ ಫೋನ್ ಮೂಲಕ ಮಾರ್ಗದರ್ಶನ",
+                trust4: "ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಅನುಕೂಲಕರ",
+                itineraryBadge: "ಸಂಪೂರ್ಣ ಯಾತ್ರಾ ಕ್ರಮ",
+                itineraryHeading: "ಯಾತ್ರೆಯ 3 ಪ್ರಮುಖ ನಿಲ್ದಾಣಗಳು",
+                itinerarySubheading: "ನಮ್ಮ ಏಕೀಕೃತ ತೀರ್ಥಯಾತ್ರೆಯಲ್ಲಿ ಕೆಳಗಿನ 3 ನಿಲ್ದಾಣಗಳ ಎಲ್ಲಾ ಪವಿತ್ರ ದೇವಾಲಯಗಳ ದರ್ಶನ ಮಾಡಿಸಲಾಗುತ್ತದೆ:",
+                stop1Badge: "ನಿಲ್ದಾಣ 1 • ಜನ್ಮಸ್ಥಳ ಮತ್ತು ಶಕ್ತಿಪೀಠ",
+                stop1Title: "ಪಿಠಾಪುರಂ ಮತ್ತು ಹತ್ತಿರದ ದೇವಾಲಯಗಳು",
+                stop1Item1: "ಪಾದಗಯ, ಕುಕ್ಕುಟೇಶ್ವರ ಸ್ವಾಮಿ, ಪುರುಹೂತಿಕಾ ದೇವಿ ಮತ್ತು ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭ ಮಹಾಸಂಸ್ಥಾನ",
+                stop1Item2: "ಅನ್ನವರಂ (ಶ್ರೀ ಸತ್ಯನಾರಾಯಣ ಸ್ವಾಮಿ ದೇವಾಲಯ ದರ್ಶನ)",
+                stop1Item3: "ದ್ರಾಕ್ಷಾರಾಮಂ (ಪಂಚಾರಾಮ ಕ್ಷೇತ್ರ - ಶ್ರೀ ಭೀಮೇಶ್ವರ ಸ್ವಾಮಿ ದೇವಾಲಯ)",
+                stop1Item4: "ಕಾಕಿನಾಡ ಬೀಚ್ (Kakinada Beach)",
+                stop2Badge: "ನಿಲ್ದಾಣ 2 • ಜ್ಯೋತಿರ್ಲಿಂಗ ಮತ್ತು ಶಕ್ತಿಪೀಠ",
+                stop2Title: "ಶ್ರೀಶೈಲಂ ಮತ್ತು ಇತರ ದರ್ಶನಗಳು",
+                stop2Item1: "ಶ್ರೀ ಮಲ್ಲಿಕಾರ್ಜುನ ಜ್ಯೋತಿರ್ಲಿಂಗ ಮತ್ತು ಭ್ರಮರಾಂಬ ದೇವಿ ದೇವಾಲಯ ದರ್ಶನ",
+                stop2Item2: "ಸಾಕ್ಷಿ ಗಣಪತಿ, ಪಂಚಮಠಗಳು ಮತ್ತು ಪಾತಾಳಗಂಗಾ ನದಿ ದರ್ಶನ",
+                stop2Item3: "ಛತ್ರಪತಿ ಶಿವಾಜಿ ಮಹಾರಾಜರ ದೇವಾಲಯ ಮತ್ತು ಮ್ಯೂಸಿಯಂ",
+                stop3Badge: "ನಿಲ್ದಾಣ 3 • ದತ್ತ ತಪೋಭೂಮಿ ಮತ್ತು ಗುರು ರಾಘವೇಂದ್ರ ಕ್ಷೇತ್ರ",
+                stop3Title: "ಕುರವಪುರ, ಮಂತ್ರಾಲಯಂ ಮತ್ತು ಇತರ ಕ್ಷೇತ್ರಗಳು",
+                stop3Item1: "ಕುರವಪುರ ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭ ದೇವಾಲಯ ದರ್ಶನ ಮತ್ತು ಅಭಿಷೇಕ",
+                stop3Item2: "ಮಂಥನಗುಡಿ (ಗುರುಚರಿತ್ರೆಯ 10ನೇ ಅಧ್ಯಾಯ) ಮತ್ತು ಟೆಂಬೆ ಸ್ವಾಮಿ ಗುಹೆ ದರ್ಶನ",
+                stop3Item3: "ಮಂತ್ರಾಲಯಂ ಶ್ರೀ ರಾಘವೇಂದ್ರ ಸ್ವಾಮಿ ಮಠ ದರ್ಶನ",
+                stop3Item4: "ಪಂಚಮುಖಿ ಆಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಾಲಯ ದರ್ಶನ",
+                otherToursBadge: "ಸಂಪೂರ್ಣ ಭಾರತ ಮತ್ತು ನೇಪಾಳ ತೀರ್ಥಯಾತ್ರೆಗಳು",
+                otherToursHeading: "ನಮ್ಮ ಇತರ ವಿಶೇಷ ಯಾತ್ರೆಗಳು (ನೋಂದಣಿಗೆ ಲಭ್ಯವಿದೆ)",
+                selectTourCta: "ಈ ಯಾವುದೇ ಯಾತ್ರೆಗೆ ಇಂದೇ ನೋಂದಾಯಿಸಿ",
+                midCtaText: "ಇಂದೇ ಯಾವುದೇ ನೋಂದಣಿ ಶುಲ್ಕವಿಲ್ಲದೆ ಈ ಪವಿತ್ರ ಯಾತ್ರೆಯಲ್ಲಿ ನಿಮ್ಮ ಸ್ಥಾನವನ್ನು ಕಾಯ್ದಿರಿಸಿ!",
+                contactHeading: "ಫೋನ್ ಮೂಲಕ ನೇರ ಮಾರ್ಗದರ್ಶನ ಬೇಕೇ?",
+                contactSubheading: "ಯಾತ್ರೆಯ ದಿನಾಂಕಗಳು ಮತ್ತು ಕುಟುಂಬ ಬುಕಿಂಗ್ ಸಹಾಯಕ್ಕಾಗಿ ನಮಗೆ ನೇರವಾಗಿ ಕರೆ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಮಾಡಿ.",
+                footerSubtitle: "ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭ ಕುರವಪುರ ದರ್ಶನ ಯಾತ್ರೆ (ಪಿಠಾಪುರಂ • ಶ್ರೀಶೈಲಂ • ಕುರವಪುರ • ಮಂತ್ರಾಲಯಂ)",
+                copyright: "© 2026 ಕುರವಪುರ ಯಾತ್ರಾ ಮಾರ್ಗದರ್ಶನ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+                formBadge: "100% ಉಚಿತ ನೋಂದಣಿ",
+                modalHeading: "ಯಾತ್ರಾ ನೋಂದಣಿ ಫಾರ್ಮ್",
+                labelYatra: "ಯಾತ್ರೆಯ ಹೆಸರು ಆಯ್ಕೆಮಾಡಿ",
+                yatras: {
+                    tour1: "🛕 ಪಿಠಾಪುರ • ಕುರವಪುರ • ಮಂತ್ರಾಲಯ • ಗಾಣಗಾಪುರ",
+                    tour2: "🛕 ಶ್ರೀಶೈಲಂ • ತಿರುಪತಿ • ರಾಮೇಶ್ವರಂ • ಕನ್ಯಾಕುಮಾರಿ",
+                    tour3: "🛕 ಕಾಶಿ • ಅಯೋಧ್ಯೆ • ಪ್ರಯಾಗ್‌ರಾಜ್ • ಗಯಾ • ಬೋಧಗಯಾ",
+                    tour4: "🛕 ಬದರಿನಾಥ • ಕೇದಾರನಾಥ • ಗಂಗೋತ್ರಿ • ಯಮುನೋತ್ರಿ",
+                    tour5: "🛕 ಉಜ್ಜಯಿನಿ • ಓಂಕಾರೇಶ್ವರ • ಮಹಾಕಾಲ",
+                    tour6: "🛕 ಸೋಮನಾಥ • ದ್ವಾರಕಾ • ಗಿರ್ನಾರ್",
+                    tour7: "🛕 ಜಗನ್ನಾಥ ಪುರಿ • ಕೋಣಾರ್ಕ್ • ಭುವನೇಶ್ವರ",
+                    tour8: "🛕 ಹರಿದ್ವಾರ • ಋಷಿಕೇಶ • ಅಮರನಾಥ • ವೈಷ್ಣೋದೇವಿ",
+                    tour9: "🛕 ಲುಂಬಿನಿ • ಪೋಖರಾ • ಕಠ್ಮಂಡು • ಮುಕ್ತಿನಾಥ",
+                    tour10: "🛕 ಕೊಚ್ಚಿನ್ • ಮುನ್ನಾರ್ • ತೆಕ್ಕಡಿ • ಅಲೆಪ್ಪಿ",
+                    tour11: "🛕 ಕಾಮಾಖ್ಯ ದೇವಿ ಯಾತ್ರೆ",
+                    tour12: "🛕 ಅಸ್ಸಾಂ • ಮೇಘಾಲಯ • ಅರುಣಾಚಲ ಪ್ರದೇಶ ಯಾತ್ರೆ"
+                },
+                labelName: "ವ್ಯಕ್ತಿಯ ಹೆಸರು",
+                placeholderName: "ಉದಾ. ರಮೇಶ್ ದೇಶ್‌ಮುಖ್",
+                labelMobile: "ಫೋನ್ ಸಂಖ್ಯೆ",
+                placeholderMobile: "10 ಅಂಕಿಯ ಫೋನ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ",
+                labelTimeframe: "ಯಾವಾಗ ಯಾತ್ರೆ ಮಾಡುತ್ತೀರಿ",
+                timeframes: {
+                    thisMonth: "ಈ ತಿಂಗಳು",
+                    nextMonth: "ಮುಂದಿನ ತಿಂಗಳು",
+                    within3Months: "2-3 ತಿಂಗಳೊಳಗೆ",
+                    holidays: "ರಜಾದಿನಗಳಲ್ಲಿ",
+                    flexible: "ದಿನಾಂಕ ನಿಗದಿಯಾದ ನಂತರ"
+                },
+                msgLabels: {
+                    yatra: "ಯಾತ್ರೆಯ ಹೆಸರು",
+                    name: "ವ್ಯಕ್ತಿಯ ಹೆಸರು",
+                    phone: "ಫೋನ್ ಸಂಖ್ಯೆ",
+                    period: "ಯಾವಾಗ ಯಾತ್ರೆ ಮಾಡುತ್ತೀರಿ"
+                },
+                submitPrimaryBtn: "WhatsApp ಮತ್ತು Email ಮೂಲಕ ನೋಂದಾಯಿಸಿ",
+                submitSmsBtn: "ಅಥವಾ SMS ಮೂಲಕ ಕಳುಹಿಸಿ (Send via SMS)",
+                sendingStatus: "ನೋಂದಣಿ ವಿವರಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತಿದೆ & WhatsApp ತೆರೆಯಲಾಗುತ್ತಿದೆ...",
+                sentStatus: "ನೋಂದಣಿ ವಿವರಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ & WhatsApp ತೆರೆಯಲಾಗಿದೆ! ನಾವು ಶೀಘ್ರದಲ್ಲೇ ಕರೆ ಮಾಡುತ್ತೇವೆ.",
+                validationError: "ದಯವಿಟ್ಟು ಮೊದಲು ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು 10 ಅಂಕಿಯ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ."
+            }
+        };
+
+        // Render showcase grid of all 12 tours so visitors see them on the page too
+        function renderToursShowcase(t) {
+            const grid = document.getElementById("toursShowcaseGrid");
+            if (!grid || !t.yatras) return;
+            grid.innerHTML = "";
+            Object.entries(t.yatras).forEach(([key, label]) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "text-left p-3 rounded-xl bg-amber-50 hover:bg-orange-100 border border-orange-200 transition flex items-center justify-between gap-2 cursor-pointer group";
+                btn.innerHTML = `<span class="leading-snug">${label}</span><i class="fa-solid fa-chevron-right text-orange-500 group-hover:translate-x-0.5 transition-transform shrink-0 text-xs"></i>`;
+                btn.onclick = () => {
+                    openRegistrationModal(key);
+                };
+                grid.appendChild(btn);
+            });
+        }
+
+        // Dynamic Language Switcher
+        function changeLanguage(lang) {
+            if (!i18n[lang]) lang = "mr";
+            currentLang = lang;
+            const t = i18n[lang];
+
+            document.documentElement.lang = lang;
+            document.title = t.pageTitle;
+
+            const topMantra = document.getElementById("topMantra");
+            if (topMantra) topMantra.innerHTML = t.topMantra;
+
+            document.querySelectorAll("[data-i18n]").forEach(el => {
+                const key = el.getAttribute("data-i18n");
+                if (t[key]) el.textContent = t[key];
+            });
+
+            document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+                const key = el.getAttribute("data-i18n-placeholder");
+                if (t[key]) el.placeholder = t[key];
+            });
+
+            const yatraSelect = document.getElementById("regYatra");
+            if (yatraSelect && t.yatras) {
+                Array.from(yatraSelect.options).forEach(opt => {
+                    if (t.yatras[opt.value]) {
+                        opt.textContent = t.yatras[opt.value];
+                    }
+                });
+            }
+
+            const tfSelect = document.getElementById("regTimeframe");
+            if (tfSelect && t.timeframes) {
+                Array.from(tfSelect.options).forEach(opt => {
+                    if (t.timeframes[opt.value]) {
+                        opt.textContent = t.timeframes[opt.value];
+                    }
+                });
+            }
+
+            renderToursShowcase(t);
+
+            const quickWa = `https://wa.me/91${OWNER_PHONE}?text=${encodeURIComponent(t.heroTitle)}`;
+            const heroWa = document.getElementById("heroWhatsappLink");
+            const mobileWa = document.getElementById("mobileWhatsappBarLink");
+            if (heroWa) heroWa.href = quickWa;
+            if (mobileWa) mobileWa.href = quickWa;
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            changeLanguage("mr");
+        });
+
+        function openRegistrationModal(preselectTourKey = null) {
+            const modal = document.getElementById("registrationModal");
+            const banner = document.getElementById("statusBanner");
+            if (banner) banner.classList.add("hidden");
+            if (preselectTourKey) {
+                const yatraSelect = document.getElementById("regYatra");
+                if (yatraSelect) yatraSelect.value = preselectTourKey;
+            }
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeRegistrationModal() {
+            const modal = document.getElementById("registrationModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // Build exact 4-line message in the currently selected language
+        function buildCompactMessage() {
+            const t = i18n[currentLang] || i18n.mr;
+            const yatraKey = document.getElementById("regYatra").value;
+            const rawYatraName = (t.yatras && t.yatras[yatraKey]) ? t.yatras[yatraKey] : t.heroTitle;
+            const yatraName = rawYatraName.replace(/^🛕\s*/, "").trim();
+            const name = document.getElementById("regName").value.trim();
+            const mobile = document.getElementById("regMobile").value.trim();
+            const tfKey = document.getElementById("regTimeframe").value;
+            const period = (t.timeframes && t.timeframes[tfKey]) ? t.timeframes[tfKey] : tfKey;
+
+            const labels = t.msgLabels || {
+                yatra: "यात्रेचे नाव",
+                name: "व्यक्तीचे नाव",
+                phone: "फोन नंबर",
+                period: "कधी यात्रा करणार"
+            };
+
+            const message = `${labels.yatra}: ${yatraName}\n${labels.name}: ${name}\n${labels.phone}: ${mobile}\n${labels.period}: ${period}`;
+            return { yatraName, name, mobile, period, message };
+        }
+
+        function showStatusBanner(text, isError = false) {
+            const banner = document.getElementById("statusBanner");
+            if (!banner) return;
+            banner.textContent = text;
+            banner.classList.remove("hidden", "bg-red-50", "text-red-700", "border-red-300", "bg-green-50", "text-green-800", "border-green-300");
+            if (isError) {
+                banner.classList.add("bg-red-50", "text-red-700", "border-red-300");
+            } else {
+                banner.classList.add("bg-green-50", "text-green-800", "border-green-300");
+            }
+        }
+
+        // Primary Submit: Google Sheets + Email (upgandhe@gmail.com) + WhatsApp (9890602271)
+        async function handleMultiChannelSubmit(event) {
+            event.preventDefault();
+            const t = i18n[currentLang] || i18n.mr;
+            const { yatraName, name, mobile, period, message } = buildCompactMessage();
+
+            if (!name || !/^[0-9]{10}$/.test(mobile)) {
+                showStatusBanner(t.validationError, true);
+                return;
+            }
+
+            showStatusBanner(t.sendingStatus, false);
+
+            // 1. Open WhatsApp immediately with the exact 4-line message
+            const waUrl = `https://wa.me/91${OWNER_PHONE}?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, "_blank");
+
+            // 2. Save to Google Sheets in background if GOOGLE_SHEET_URL is configured
+            if (GOOGLE_SHEET_URL && GOOGLE_SHEET_URL.trim() !== "") {
+                try {
+                    fetch(GOOGLE_SHEET_URL.trim(), {
+                        method: "POST",
+                        mode: "no-cors",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify({
+                            yatra: yatraName,
+                            name: name,
+                            mobile: mobile,
+                            period: period
+                        })
+                    });
+                } catch (sheetErr) {
+                    console.error("Google Sheet background sync error:", sheetErr);
+                }
+            }
+
+            // 3. Send background Email via FormSubmit AJAX to upgandhe@gmail.com
+            try {
+                await fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: JSON.stringify({
+                        _subject: `${yatraName} - ${name} (${mobile})`,
+                        _template: "table",
+                        _captcha: "false",
+                        "यात्रेचे नाव (Yatra)": yatraName,
+                        "व्यक्तीचे नाव (Name)": name,
+                        "फोन नंबर (Phone)": mobile,
+                        "कधी यात्रा करणार (Period)": period,
+                        "संदेश (Message)": message
+                    })
+                });
+                showStatusBanner(t.sentStatus, false);
+            } catch (err) {
+                showStatusBanner(t.sentStatus, false);
+            }
+        }
+
+        // Secondary Action: Open SMS app pre-filled with the exact 4-line message
+        function handleSmsSubmit() {
+            const t = i18n[currentLang] || i18n.mr;
+            const { name, mobile, message } = buildCompactMessage();
+
+            if (!name || !/^[0-9]{10}$/.test(mobile)) {
+                showStatusBanner(t.validationError, true);
+                return;
+            }
+
+            const smsUrl = `sms:+91${OWNER_PHONE}?body=${encodeURIComponent(message)}`;
+            window.location.href = smsUrl;
+        }
+    </script>
+</body>
+</html>
